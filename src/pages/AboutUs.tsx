@@ -16,7 +16,7 @@ const AboutUs = () => {
         "It's the foundation of our culture. It means we operate with a level of discipline, structure, and accountability that is rare in the tech space. For you, this translates into clear communication, projects delivered on schedule, and a reliable team that is relentlessly focused on achieving the objective.",
     },
     {
-      question: 'Why the name "Airbridge Devs"?',
+      question: 'Why the name "AirBridge Devs"?',
       answer:
         "An airbridge is a critical lifeline in complex operations, built to deliver vital resources with speed and precision. We founded our company on this exact principle: to be a direct, reliable, and secure connection that delivers our clients the critical technical capabilities they need to succeed.",
     },
@@ -65,7 +65,7 @@ const AboutUs = () => {
                 Our Mission: Connecting Vision with Precision
               </h2>
               <p className="text-muted-foreground mb-4 sm:mb-6 text-sm sm:text-base leading-relaxed">
-                Airbridge Devs is founded on a core engineering principle: the
+                AirBridge Devs is founded on a core engineering principle: the
                 "airbridge," which creates a direct and reliable connection for
                 delivering critical capabilities.
               </p>

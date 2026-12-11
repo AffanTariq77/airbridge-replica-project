@@ -255,7 +255,7 @@ const DesktopHomeSections = () => {
                   <span className="section-badge mb-6 inline-block text-[#222222] bg-[#F7F7F8]">ABOUT US</span>
                   <h2 className="text-3xl lg:text-4xl font-bold mb-6">Our Mission: Connecting Vision with Precision</h2>
                   <p className="text-muted-foreground mb-6">
-                    Airbridge Devs is founded on a core engineering principle: the "airbridge," which creates a direct and reliable connection for delivering critical capabilities.
+                    AirBridge Devs is founded on a core engineering principle: the "airbridge," which creates a direct and reliable connection for delivering critical capabilities.
                   </p>
                   <p className="text-muted-foreground mb-8">
                     Guided by our founder's ex-Airforce background, our culture of discipline, structure, and operational excellence is precisely how we turn ambitious goals into measurable results.

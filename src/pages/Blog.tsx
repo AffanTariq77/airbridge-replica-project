@@ -24,8 +24,6 @@ const Blog = () => {
   const activeSlug = searchParams.get("category");
 
   useEffect(() => {
-    document.title = "Blog | Airbridge Devs";
-
     let active = true;
 
     listCategories().then((data) => {

@@ -105,7 +105,7 @@ const BookADemo = () => {
                 </Button>
               </div>
             ) : (
-              <iframe src={embedSrc} title="Book a briefing with Airbridge Devs" className="w-full h-[660px] border-0" />
+              <iframe src={embedSrc} title="Book a briefing with AirBridge Devs" className="w-full h-[660px] border-0" />
             )}
           </div>
         </div>

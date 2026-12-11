@@ -27,7 +27,7 @@ const Header = () => {
 
             <img
               src="/images/airbridge-logo.svg"
-              alt="Airbridge Devs Logo"
+              alt="AirBridge Devs Logo"
               width={170}
               height={34}
               decoding="async"

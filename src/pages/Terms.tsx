@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -85,10 +84,6 @@ const sections = [
 ];
 
 const Terms = () => {
-  useEffect(() => {
-    document.title = "Terms and Conditions | Airbridge Devs";
-  }, []);
-
   return (
     <div className="min-h-screen bg-background">
       <Header />

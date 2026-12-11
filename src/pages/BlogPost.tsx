@@ -13,7 +13,9 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { setMeta } from "@/lib/seo";
 import {
+  excerpt,
   getPostBySlug,
   readingTime,
   type BlogPost as BlogPostType,
@@ -126,7 +128,7 @@ const BlogPost = () => {
   }, [slug]);
 
   useEffect(() => {
-    document.title = post ? `${post.title} | Airbridge Devs` : "Blog | Airbridge Devs";
+    if (post) setMeta(`/blog/${post.slug}`, `${post.title} | AirBridge Devs`, excerpt(post, 155));
   }, [post]);
 
   // Go back to wherever they came from, falling back to the blog index on a
@@ -220,8 +222,39 @@ const BlogPost = () => {
     ? Boolean(summary)
     : bodyIsMarkdown && Boolean(summary) && summary !== markdown && summary.length <= 400;
 
+  // Structured data for search engines and AI crawlers. "<" is escaped so post
+  // text can never close the script tag.
+  const org = { "@type": "Organization", name: "AirBridge Devs", url: "https://airbridgedevs.com/" };
+  const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      headline: post.title,
+      description: excerpt(post, 155),
+      image: post.cover_image_url || undefined,
+      datePublished: post.created_at,
+      dateModified: post.updated_at,
+      mainEntityOfPage: `https://airbridgedevs.com/blog/${post.slug}`,
+      author: org,
+      publisher: org,
+    },
+    faqs.length && {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    },
+  ].filter(Boolean);
+
   return (
     <div className="min-h-screen bg-[hsl(var(--brand-lavender-dark))]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
+      />
       <Header />
 
       {/* White band so the article is clearly its own section, separate from
@@ -238,7 +271,7 @@ const BlogPost = () => {
                   AD
                 </div>
                 <div className="min-w-0">
-                  <p className="text-sm font-semibold">Airbridge Devs</p>
+                  <p className="text-sm font-semibold">AirBridge Devs</p>
                   <p className="flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
                     <span>{format(new Date(post.created_at), "d MMMM yyyy")}</span>
                     <span aria-hidden="true">·</span>

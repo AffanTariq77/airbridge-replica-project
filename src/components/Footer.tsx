@@ -34,7 +34,7 @@ const Footer = () => {
           <div className="md:col-span-3 xl:col-span-1">
             <img
               src="/images/airbridge-logo.svg"
-              alt="Airbridge Devs"
+              alt="AirBridge Devs"
               loading="lazy"
               decoding="async"
               width={128}

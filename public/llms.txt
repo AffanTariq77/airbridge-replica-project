@@ -1,0 +1,27 @@
+# AirBridge Devs
+
+> AirBridge Devs is a GenAI engineering studio with a registered company in Singapore and its engineering team in Pakistan. We build AI agents, add AI to existing websites and products, run LLM cost audits, and provide senior GenAI and full-stack engineers to startups and SMEs in the US and the Gulf (Saudi Arabia, UAE).
+
+- Typical project: 2 to 3 weeks, starting around $2,000
+- Niches: real estate, e-commerce, restaurants and food tech, AI products
+- Contact: info@airbridgedevs.com, +1 628 262 5009
+
+## Services
+
+- [Services overview](https://airbridgedevs.com/services): AI engineering, LLM integration and cost optimisation, staff augmentation
+- [AI-driven engineering and consulting](https://airbridgedevs.com/services/ai-driven-engineering-and-consulting): AI strategy, roadmap and integration into operations
+- [Staff augmentation](https://airbridgedevs.com/services/staff-augmentation): vetted senior GenAI and full-stack engineers who join your team
+- [AI expertise](https://airbridgedevs.com/ai-expertise): LLM integrations, AI guardrails, automation, secure AI systems
+- [LLM cost optimisation](https://airbridgedevs.co): LLM cost audits that cut model API spend
+
+## Company
+
+- [About us](https://airbridgedevs.com/about-us)
+- [Contact](https://airbridgedevs.com/contact-us)
+- [Book a call](https://airbridgedevs.com/bookademo)
+- [Terms](https://airbridgedevs.com/terms)
+
+## Blog
+
+- [All articles](https://airbridgedevs.com/blog): AI agents, LLM costs, AI for real estate, e-commerce and restaurants, hiring GenAI engineers
+- [Sitemap with every article](https://airbridgedevs.com/sitemap.xml)

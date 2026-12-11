@@ -20,7 +20,7 @@ const BlogCard = ({ slug, title, excerpt, coverImageUrl, createdAt, minutes }: B
           AD
         </div>
         <div className="min-w-0">
-          <p className="truncate text-sm font-semibold">Airbridge Devs</p>
+          <p className="truncate text-sm font-semibold">AirBridge Devs</p>
           <p className="text-xs text-muted-foreground">
             {format(new Date(createdAt), "d MMM yyyy")}
           </p>
