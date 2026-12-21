@@ -32,7 +32,7 @@ const AboutUs = () => {
       <Header />
 
       <PageHero
-        title="About Us"
+        title="A GenAI Engineering Team Built on Airforce Discipline"
         subtitle="Discover how our unique background and core principles translate into reliable, high-performance solutions."
         backgroundImage="/images/bg-staff-aug.webp"
       />

@@ -136,7 +136,7 @@ const AIExpertise = () => {
       <Header />
 
       <PageHero
-        title="Command Your AI Future"
+        title="LLM Integrations, AI Guardrails and Automation"
         subtitle="We build the intelligent systems that drive mission success."
         backgroundImage="/images/bg-ai-engineering.webp"
       />

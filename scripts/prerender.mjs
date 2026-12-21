@@ -47,6 +47,13 @@ if (!res.ok) throw new Error(`prerender: blog list failed, ${res.status} ${await
 const posts = await res.json();
 const routes = [...STATIC_ROUTES, ...posts.map((p) => `/blog/${p.slug}`)];
 
+// Off-topic posts stay published and keep working, but are kept out of search
+// results and the sitemap. Same file the app reads, so the two cannot drift.
+const noindexSlugs = new Set(
+  JSON.parse(readFileSync("src/lib/noindex-posts.json", "utf8")),
+);
+const isNoindex = (route) => noindexSlugs.has(route.replace("/blog/", ""));
+
 const template = readFileSync("dist/index.html", "utf8");
 const server = await preview({ preview: { port: 4173, strictPort: true }, logLevel: "warn" });
 const browser = await puppeteer.launch({ executablePath: chrome, args: ["--no-sandbox"] });
@@ -103,7 +110,11 @@ for (const p of pages) {
     .replace(/(<meta property="og:url" content=")[^"]*/, `$1${p.canonical}`)
     .replace(/(<meta name="twitter:title" content=")[^"]*/, `$1${t}`)
     .replace(/(<meta name="twitter:description" content=")[^"]*/, `$1${d}`)
-    .replace('<div id="root"></div>', () => `<div id="root">${p.root}</div>`);
+    .replace('<div id="root"></div>', () => `<div id="root">${p.root}</div>`)
+    .replace(
+      "</head>",
+      isNoindex(p.route) ? '  <meta name="robots" content="noindex, follow" />\n</head>' : "</head>",
+    );
   // _pages/ keeps page files apart from real folders (Apache would otherwise
   // redirect /blog to /blog/ because dist/blog/ exists)
   const file = p.route === "/" ? "dist/index.html" : `dist/_pages${p.route}.html`;
@@ -118,9 +129,13 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${routes
+  .filter((r) => !isNoindex(r))
   .map((r) => `  <url><loc>${SITE}${r === "/" ? "/" : r}</loc>${lastmod[r] ? `<lastmod>${lastmod[r]}</lastmod>` : ""}</url>`)
   .join("\n")}
 </urlset>
 `,
 );
-console.log(`prerender: ${pages.length} pages, sitemap written`);
+console.log(
+  `prerender: ${pages.length} pages, ${noindexSlugs.size} noindexed, ` +
+    `${routes.filter((r) => !isNoindex(r)).length} in sitemap`,
+);

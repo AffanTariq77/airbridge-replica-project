@@ -84,10 +84,11 @@ const Index = () => {
                 INTO THE FUTURE
               </span>
               <h1 className="text-4xl lg:text-[40px] font-extrabold mb-6 leading-[1.2] text-[#000000] font-inter">
-                Your Strategic Airbridge to the Forefront of Technology.
+                AI Agents, LLM Cost Audits and GenAI Engineers
               </h1>
               <p className="text-lg text-[#444444] mb-8 max-w-xl leading-relaxed">
-                We provide complete, mission-driven teams that specialize in advanced AI
+                Your strategic airbridge to the forefront of technology. We provide
+                complete, mission-driven teams that specialize in advanced AI
                 and full-stack development. They will help you integrate LLMs, fortify
                 your systems, and make your business operations more effective.
               </p>
