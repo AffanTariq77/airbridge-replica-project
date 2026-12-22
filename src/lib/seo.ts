@@ -58,9 +58,31 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
 const set = (selector: string, attr: string, value: string) =>
   document.head.querySelector(selector)?.setAttribute(attr, value);
 
+// Posts that are off topic for what we sell. They stay published and keep
+// working; they are just kept out of search results and the sitemap, so the
+// site reads as being about one thing. scripts/prerender.mjs reads the same
+// file, so the list cannot drift between the app and the build.
+import NOINDEX_POSTS from "./noindex-posts.json";
+
+export const isNoindexPath = (path: string) =>
+  NOINDEX_POSTS.some((slug) => path === `/blog/${slug}`);
+
+/** Add or remove the robots tag. Called on every route, so it has to undo itself. */
+export function setRobots(noindex: boolean) {
+  const existing = document.head.querySelector('meta[name="robots"]');
+  if (!noindex) {
+    existing?.remove();
+    return;
+  }
+  const el = existing ?? document.head.appendChild(document.createElement("meta"));
+  el.setAttribute("name", "robots");
+  el.setAttribute("content", "noindex, follow");
+}
+
 export function setMeta(path: string, title: string, description: string) {
   const url = `${SITE}${path}`;
   document.title = title;
+  setRobots(isNoindexPath(path));
   set('meta[name="description"]', "content", description);
   set('link[rel="canonical"]', "href", url);
   set('meta[property="og:title"]', "content", title);

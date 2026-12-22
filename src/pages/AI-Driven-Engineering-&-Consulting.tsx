@@ -45,7 +45,7 @@ const AIDrivenEngineeringAndConsulting = () => {
       <Header />
 
       <PageHero
-        title="Engineering Intelligent Operations with Actionable AI Strategy"
+        title="AI-Driven Engineering and AI Strategy Consulting"
         subtitle="Our AI-Driven Engineering and Strategic AI Consulting integrate intelligent systems into your core operations—providing the clarity, expert guidance, and actionable roadmap needed to create a decisive technological edge and achieve measurable success."
         backgroundImage="/images/bg-ai-engineering.webp"
       />

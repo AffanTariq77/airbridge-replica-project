@@ -77,7 +77,7 @@ const Services = () => {
       <Header />
 
       <PageHero
-        title="Solutions to Propel Your Mission"
+        title="AI Engineering and Staff Augmentation Services"
         subtitle="A strategic overview of our core operational capabilities."
         backgroundImage="/images/bg-services.webp"
       />

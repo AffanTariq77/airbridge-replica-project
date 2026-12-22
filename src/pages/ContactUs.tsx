@@ -30,7 +30,7 @@ const ContactUs = () => {
       <Header />
 
       <PageHero
-        title="Open a Secure Channel"
+        title="Talk to an AI Engineer About Your Project"
         subtitle="Connect with the AirBridge Devs Command!"
         backgroundImage="/images/bg-breadcrumb.webp"
       />

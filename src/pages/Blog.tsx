@@ -88,7 +88,7 @@ const Blog = () => {
       <Header />
 
       <PageHero
-        title="Ideas That Power Intelligent Growth"
+        title="AI Agents, LLM Costs and AI Engineering"
         subtitle="Insights on AI, technology, and innovation—written for those building the next decade, not just the next quarter."
         backgroundImage="/images/blog-cover.jpeg"
       />

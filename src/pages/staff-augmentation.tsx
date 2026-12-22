@@ -13,7 +13,7 @@ const StaffAugmentation = () => {
       <Header />
 
       <PageHero
-        title="Reinforcing Your Team with Strategic Expertise"
+        title="Hire Senior GenAI and Full-Stack Engineers"
         subtitle="Our Strategic Team Integration service provides the specialized expertise you need, precisely when and where 
         you need it, to overcome challenges and achieve critical objectives."
         backgroundImage="/images/bg-staff-aug.webp"
