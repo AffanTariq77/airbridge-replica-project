@@ -57,7 +57,7 @@ const Footer = () => {
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="https://www.instagram.com/airbridgedevs?fbclid=IwY2xjawRAha9leHRuA2FlbQIxMABicmlkETFOVnllQTAwNFdia2NQaEVhc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHiEYiap4dQ91eWzTF2aSsM9gFg-ZY9sqsjkpKLdGaRohhw-H_uwfUyAWLURp_aem_pUvSDQU0WjhES2vtSQ76Lw"
+                href="https://www.instagram.com/airbridgedevs"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={socialClass}
