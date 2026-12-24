@@ -23,6 +23,8 @@ const STATIC_ROUTES = [
   "/about-us",
   "/contact-us",
   "/bookademo",
+  "/case-studies",
+  ...JSON.parse(readFileSync("src/lib/case-studies.json", "utf8")).map((c) => `/case-studies/${c.slug}`),
   "/blog",
   "/terms",
 ];

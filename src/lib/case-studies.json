@@ -1,0 +1,1197 @@
+[
+  {
+    "slug": "raff-b2b-retail-marketplace",
+    "name": "Raff",
+    "kind": "Product build",
+    "industry": "B2B retail, Saudi Arabia",
+    "title": "Raff: a B2B marketplace connecting brands and retailers",
+    "metaTitle": "Raff Case Study: B2B Retail Marketplace | AirBridge Devs",
+    "description": "How AirBridge Devs built Raff, a B2B retail platform where brands and retailers manage agreements, purchase orders, shipping and payments in one place.",
+    "summary": "Raff is a B2B retail platform that connects brands with the stores that sell their products. AirBridge Devs built the platform, which takes both sides from first contact to agreement, order, delivery and payment without leaving one system.",
+    "cover": {
+      "src": "/images/case-studies/raff.webp",
+      "alt": "Raff home page with the headline The Retail Platform That Connects and Grows",
+      "caption": "The Raff home page, where brands and retailers join.",
+      "width": 1600,
+      "height": 900
+    },
+    "stats": [
+      {
+        "value": "900+",
+        "label": "Brand partners"
+      },
+      {
+        "value": "30+",
+        "label": "Retail partners"
+      },
+      {
+        "value": "9",
+        "label": "Countries in the network"
+      }
+    ],
+    "statsNote": "Figures published by Raff on tryraff.com, December 2026.",
+    "problem": [
+      "Getting a brand into physical stores usually means a separate negotiation with every retailer. Each one brings its own terms, order format and payment schedule, so growth adds paperwork as fast as it adds sales.",
+      "Retailers face the same problem from the other side. Products come from many suppliers, and each relationship lives in its own mix of emails, spreadsheets and invoices.",
+      "A marketplace only solves this if it handles what happens after the introduction. Finding a partner is the easy part. Agreeing terms, ordering, shipping and settling payment is where the work sits."
+    ],
+    "built": [
+      {
+        "title": "Marketplace",
+        "text": "Retailers discover brands, and brands reach new stores, through one shared network instead of one introduction at a time."
+      },
+      {
+        "title": "Agreement management",
+        "text": "Contracts and commercial terms are managed and tracked in the platform, so both sides work from the same version."
+      },
+      {
+        "title": "Purchase orders",
+        "text": "Orders, restocks and returns run through one central view."
+      },
+      {
+        "title": "Shipping",
+        "text": "Delivery is managed in the same place as the order it belongs to."
+      },
+      {
+        "title": "Payments and settlements",
+        "text": "Statements and payouts are automated, which reduces manual reconciliation for both sides."
+      },
+      {
+        "title": "Sales reports",
+        "text": "Sales data is brought together in one report, so partners can see what is selling."
+      }
+    ],
+    "outcome": [
+      "Raff gives brands and retailers one workflow in place of many separate supplier relationships. Its website reports more than 900 brand partners, more than 30 retail partners and a network across nine countries."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/raff-network.webp",
+        "alt": "World map linking brands to a store, labelled 900 new brands and 9 countries",
+        "caption": "The Raff network, as shown on its website.",
+        "width": 1600,
+        "height": 617
+      }
+    ],
+    "site": "https://www.tryraff.com",
+    "flow": [],
+    "highlights": [
+      {
+        "title": "Two audiences, one record",
+        "text": "Brands and retailers need different screens, but they share the same agreement, order and payment. Keeping one record means neither side has to reconcile two versions."
+      },
+      {
+        "title": "The full cycle, not only discovery",
+        "text": "Each stage leads into the next, from finding a partner to getting paid. That is what separates a working marketplace from a directory."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "The public site is available in both languages."
+      }
+    ]
+  },
+  {
+    "slug": "vacantwatch-boarded-to-built",
+    "name": "VacantWatch and Boarded to Built",
+    "kind": "Product build",
+    "industry": "Property technology, United States",
+    "title": "VacantWatch and Boarded to Built: vacant property monitoring",
+    "metaTitle": "VacantWatch and Boarded to Built Case Study | AirBridge Devs",
+    "description": "How AirBridge Devs built VacantWatch and Boarded to Built: two websites, a field app and a client portal for monitoring vacant property in the US.",
+    "summary": "VacantWatch and Boarded to Built monitor empty property across the United States through real, in-person inspections. AirBridge Devs built both websites, the field app that inspectors use and the portal where clients follow each visit.",
+    "cover": {
+      "src": "/images/case-studies/boarded-to-built.webp",
+      "alt": "Boarded to Built home page with an inspector on a restored street and the headline From Vacant to Valuable",
+      "caption": "Boarded to Built, the site for banks, cities and insurers.",
+      "width": 1600,
+      "height": 900
+    },
+    "stats": [
+      {
+        "value": "150",
+        "label": "Properties in each institutional pilot"
+      },
+      {
+        "value": "100%",
+        "label": "Human-verified inspections"
+      },
+      {
+        "value": "2",
+        "label": "Brands, each with its own audience"
+      }
+    ],
+    "statsNote": "Pilot and inspection figures published on boardedtobuilt.com and vacant-watch.com, December 2026.",
+    "problem": [
+      "An empty building is hard to look after from a distance. Trespassers move in, leaks go unnoticed and code violations build up. VacantWatch puts the average cost of a squatter eviction at $23,000.",
+      "The people responsible for these buildings are very different. A city wants a documented record it can act on. A bank wants to see a whole portfolio. A family rebuilding after a fire wants to know that someone has checked their home.",
+      "One website could not speak to all of them, but the inspection behind each promise had to be equally dependable."
+    ],
+    "built": [
+      {
+        "title": "Boarded to Built",
+        "text": "The site for cities, banks and insurance carriers. It explains the risk for each type of institution and leads to a monitoring quote or a pilot covering 150 properties."
+      },
+      {
+        "title": "VacantWatch",
+        "text": "The site for individual owners, including second homes, inherited property and homes being rebuilt. Owners can build a monitoring estimate online."
+      },
+      {
+        "title": "Field app",
+        "text": "The app guides the inspection, so every visit includes physical checks of the property."
+      },
+      {
+        "title": "Reports with human review",
+        "text": "AI analyses and drafts each visit, and a person checks it before it reaches the client."
+      },
+      {
+        "title": "Client portal",
+        "text": "Owners sign in to see their latest visits, photo reports and any flags raised across their properties."
+      }
+    ],
+    "outcome": [
+      "Each audience now has a service that speaks to its own risk. Clients can follow the condition of a property from anywhere, with photos and a reviewed report behind each visit."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/vacantwatch.webp",
+        "alt": "VacantWatch home page with the headline Peace of mind for vacant properties",
+        "caption": "VacantWatch, the site for individual property owners.",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "src": "/images/case-studies/vacantwatch-client-portal.webp",
+        "alt": "VacantWatch client portal sign-in page listing photo reports, reviewed AI analysis and a permanent property record",
+        "caption": "The client portal, where owners see visits, photo reports and flags.",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "site": "https://www.vacant-watch.com",
+    "flow": [],
+    "highlights": [
+      {
+        "title": "Two front doors, one service",
+        "text": "Institutions and homeowners each get their own language, evidence and next step, while the inspections follow one approach."
+      },
+      {
+        "title": "AI drafts, people decide",
+        "text": "AI speeds up the paperwork, but a person approves what the client reads. That matters when a report may support an insurance claim or a legal step."
+      },
+      {
+        "title": "A record that builds up",
+        "text": "Reports, photos and flags stay in one place, so an owner can see what has changed since the last visit."
+      }
+    ]
+  },
+  {
+    "slug": "guest-house-natchez",
+    "name": "The Guest House Natchez",
+    "kind": "Product build",
+    "industry": "Hospitality, United States",
+    "title": "The Guest House Natchez: a hotel website that tells a story",
+    "metaTitle": "The Guest House Natchez Case Study | AirBridge Devs",
+    "description": "How AirBridge Devs designed and built the website for The Guest House Natchez, a historic Mississippi mansion hotel, with a live interactive Family Tree.",
+    "summary": "The Guest House Natchez is a Black-owned hotel in an 1840 mansion in downtown Natchez, Mississippi. AirBridge Devs designed and built its website, which brings together room bookings, events, the history of the house and a live Family Tree that anyone can join.",
+    "cover": {
+      "src": "/images/case-studies/guest-house-natchez.webp",
+      "alt": "The House page comparing a drawing of the mansion in 1840 with a photo of it today",
+      "caption": "The House page sets the 1840 building beside the house today.",
+      "width": 1600,
+      "height": 900
+    },
+    "stats": [
+      {
+        "value": "1840",
+        "label": "Year the house was built"
+      },
+      {
+        "value": "16",
+        "label": "Rooms, each with a name and a story"
+      },
+      {
+        "value": "31",
+        "label": "People honoured on the Family Tree"
+      }
+    ],
+    "statsNote": "Figures published on tghnatchez.com, December 2026.",
+    "problem": [
+      "Most hotel websites have one job: sell a room. This one had to take bookings, promote events, invite support and tell a difficult history honestly.",
+      "Those goals can work against each other. A booking button beside a serious story can feel careless, and a long history can hide the way to book.",
+      "The site also needed to give people who may never visit Natchez a real way to take part."
+    ],
+    "built": [
+      {
+        "title": "The Family Tree",
+        "text": "Supporters add a light in someone's name to an illuminated oak. Visitors can explore the lights, search for a name and read who is already there."
+      },
+      {
+        "title": "Ways to take part",
+        "text": "Support levels are explained side by side for individuals and businesses, with the benefits of each one shown before payment."
+      },
+      {
+        "title": "The House",
+        "text": "A sliding comparison sets a drawing of the building in 1840 against the house today."
+      },
+      {
+        "title": "Stay and Gather",
+        "text": "Rooms, dining and events have their own pages. Each suite is introduced through the person it is named for."
+      },
+      {
+        "title": "Direct booking",
+        "text": "A booking button stays in the main menu, so guests can move from the story to a reservation at any point."
+      }
+    ],
+    "outcome": [
+      "Visitors can book a room, plan an event, read the history or add a name to it, all from the same menu. The Family Tree gives supporters anywhere a lasting place in the story of the house."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/guest-house-natchez-family-tree.webp",
+        "alt": "The Family Tree page showing a large oak covered in small lights, each one a dedication",
+        "caption": "The Family Tree. Every light is a dedication.",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "src": "/images/case-studies/guest-house-natchez-stay.webp",
+        "alt": "The Stay page showing three guest rooms with four-poster beds",
+        "caption": "The Stay page. Each suite is named for someone from Natchez history.",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "site": "https://www.tghnatchez.com",
+    "flow": [],
+    "highlights": [
+      {
+        "title": "The story sets the pace",
+        "text": "Dark, quiet pages carry the history, and lighter ones carry the rooms and events. The design changes with the subject."
+      },
+      {
+        "title": "Taking part is visible",
+        "text": "A dedication becomes a light on the tree, with its own permanent number in the house registry. Supporters can see what they added."
+      },
+      {
+        "title": "Online and in the building",
+        "text": "Names from the Story Keeper level and above also join a permanent mural inside the house."
+      }
+    ]
+  },
+  {
+    "slug": "workability-ergofit-examfit",
+    "name": "Workability",
+    "kind": "Product build",
+    "industry": "Occupational health, United States",
+    "title": "Workability: fitness-for-duty software for employers and clinics",
+    "metaTitle": "Workability Case Study: ErgoFIT and ExamFIT | AirBridge Devs",
+    "description": "How AirBridge Devs modernised ErgoFIT and built ExamFIT, two occupational health products that help match workers to jobs they can do safely.",
+    "summary": "ErgoFIT and ExamFIT help employers and healthcare providers decide whether a worker is ready for a specific job. AirBridge Devs modernised ErgoFIT and built ExamFIT for WorkAbility Systems. One records what the job demands, and the other tests what the worker can do.",
+    "cover": {
+      "src": "/images/case-studies/workability.webp",
+      "alt": "ErgoFIT product page with the headline From Job Demands to Work Ready and a worker marked work ready",
+      "caption": "ErgoFIT covers job demands, job matching and accommodations.",
+      "width": 1600,
+      "height": 900
+    },
+    "stats": [
+      {
+        "value": "2",
+        "label": "Products delivered"
+      },
+      {
+        "value": "8",
+        "label": "Core features in ErgoFIT"
+      },
+      {
+        "value": "8",
+        "label": "Core features in ExamFIT"
+      }
+    ],
+    "statsNote": "Feature counts from the product pages on workerfit.ai, December 2026.",
+    "problem": [
+      "Three groups decide whether someone is fit for a job, and they often work apart. The employer knows the job, the provider examines the worker, and the worker knows their own limits.",
+      "When job demands are not written down in detail, a provider has to judge fitness without knowing what the work involves. Paper reports make this worse, because they are hard to maintain and hard to share.",
+      "The result can be a poor job match, a restriction nobody needed, or a return to work that is difficult to explain later."
+    ],
+    "built": [
+      {
+        "title": "ErgoFIT: job demands",
+        "text": "Mobile surveys collect and validate what each job requires. Reports are searchable and shared according to each person's role."
+      },
+      {
+        "title": "ErgoFIT: job changes",
+        "text": "Employers can record job modifications, rate how well they work and manage transitional work for people returning after an injury."
+      },
+      {
+        "title": "ExamFIT: paperless exams",
+        "text": "Examiners run standardised fitness-for-duty exams on a mobile device, from simple movement screens to full functional capacity evaluations."
+      },
+      {
+        "title": "ExamFIT: guidance and reports",
+        "text": "Test instructions are available online during the exam, and workers can read their reports through secure access."
+      },
+      {
+        "title": "Access control",
+        "text": "Examiners see only the groups assigned to them."
+      }
+    ],
+    "outcome": [
+      "Employers, providers and workers can work from the same information, from hiring through to return to work. Decisions rest on recorded job demands and standard tests, with a report that can be reviewed later."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/workability-examfit.webp",
+        "alt": "ExamFIT product page with the headline Fitness-for-duty simplified, shown on a laptop and a phone",
+        "caption": "ExamFIT runs standardised fitness-for-duty exams without paper.",
+        "width": 1600,
+        "height": 709
+      }
+    ],
+    "site": "https://www.workerfit.ai",
+    "flow": [],
+    "highlights": [
+      {
+        "title": "The job and the exam are connected",
+        "text": "A provider can test against the real demands of a role instead of a general idea of fitness."
+      },
+      {
+        "title": "Standardised by design",
+        "text": "Shared protocols and instructions help different examiners assess workers in the same way."
+      },
+      {
+        "title": "Built for sensitive information",
+        "text": "Reports sit behind secure, role-based access, because they concern people's health and employment."
+      }
+    ]
+  },
+  {
+    "slug": "uselocal-qr-payments",
+    "name": "UseLocal",
+    "kind": "Product build",
+    "industry": "Restaurant payments, Gulf",
+    "title": "UseLocal: QR payments at the table for restaurants",
+    "metaTitle": "UseLocal Case Study: QR Pay-at-Table Platform | AirBridge Devs",
+    "description": "How AirBridge Devs built UseLocal, a QR pay-at-table platform for restaurants, with bill splitting, tipping, loyalty, POS links and a live venue dashboard.",
+    "summary": "Local lets restaurant guests pay from their own phone. They scan a code at the table, see the bill, split it if they want to and pay in the browser. AirBridge Devs built the platform for both sides: the guest's screens and the dashboard the venue runs on.",
+    "cover": {
+      "src": "/images/case-studies/uselocal.webp",
+      "alt": "Local home page next to a phone showing a restaurant bill being split",
+      "caption": "Local, the pay-at-table product used by guests and venues.",
+      "width": 1600,
+      "height": 900
+    },
+    "stats": [
+      {
+        "value": "250+",
+        "label": "Venues signed across the Gulf"
+      },
+      {
+        "value": "0",
+        "label": "Apps for guests to download"
+      },
+      {
+        "value": "25 to 30%",
+        "label": "Higher average order value"
+      }
+    ],
+    "statsNote": "Venue and order value figures published by Local on uselocal.co, December 2026.",
+    "problem": [
+      "Paying is often the slowest part of a restaurant visit. Guests ask for the bill, wait for the card machine, then work out who owes what.",
+      "For the venue, that wait keeps tables occupied and staff busy with payments instead of guests.",
+      "A faster payment is only useful if the venue can trust it. Staff need to see which tables have paid, and the bill has to close in the system the restaurant already uses."
+    ],
+    "built": [
+      {
+        "title": "Scan and pay",
+        "text": "The code on the table opens the bill in the phone's browser. There is no app and no sign-up."
+      },
+      {
+        "title": "Menu and ordering",
+        "text": "Guests can browse the menu, search it, add items and send the order from the same screen."
+      },
+      {
+        "title": "Bill splitting",
+        "text": "A group can pay in full or split the bill. A tracker shows how much has been paid and what remains."
+      },
+      {
+        "title": "Tips",
+        "text": "Guests choose a tip as they pay, and each one is recorded against its bill and shift."
+      },
+      {
+        "title": "Venue dashboard",
+        "text": "A live floor view shows which tables are open, paying or paid. Reports separate bills, tips, refunds and settlements by venue and by day."
+      },
+      {
+        "title": "POS connection",
+        "text": "Paid bills close automatically in supported systems, including Foodics, Oracle Simphony, Revel and LS Retail."
+      },
+      {
+        "title": "Loyalty",
+        "text": "Guests earn rewards as they pay, without a separate card or app."
+      }
+    ],
+    "outcome": [
+      "Guests can pay when they are ready, and staff can see it as it happens. Local reports more than 250 venues signed across the Gulf and average orders 25 to 30% higher at venues using the service."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/uselocal-guest-phone.webp",
+        "alt": "Phone showing the guest view for table 12 with a Start Ordering button",
+        "caption": "Guests scan the table card and start in the browser. Demo venue from the Local website.",
+        "width": 1600,
+        "height": 839
+      },
+      {
+        "src": "/images/case-studies/uselocal-venue-dashboard.webp",
+        "alt": "Local venue dashboard showing paid tables, tips and a live floor view",
+        "caption": "The venue dashboard shows each table as it pays. Sample data from the Local website.",
+        "width": 1600,
+        "height": 937
+      }
+    ],
+    "site": "https://www.uselocal.co",
+    "flow": [],
+    "highlights": [
+      {
+        "title": "Nothing to download",
+        "text": "The whole guest journey runs in Safari or Chrome, so a first-time visitor can use it straight away."
+      },
+      {
+        "title": "Splitting without confusion",
+        "text": "Everyone at the table can see the progress of a shared bill, so nobody has to do the sums."
+      },
+      {
+        "title": "It fits the existing till",
+        "text": "Connecting to the venue's POS means staff do not have to enter the payment twice."
+      }
+    ]
+  },
+  {
+    "slug": "ai-content-engine",
+    "name": "AI Content Engine",
+    "kind": "AI automation",
+    "industry": "Marketing",
+    "title": "AI content engine: plan once, publish every day",
+    "metaTitle": "AI Content Engine Case Study: Automated Posting | AirBridge Devs",
+    "description": "How AirBridge Devs built an AI content engine that reads a content calendar, writes posts, creates images and publishes to Instagram and LinkedIn daily.",
+    "summary": "This AI content engine turns a simple content calendar into published posts. AirBridge Devs built it to read the day's plan, write the copy, create a matching image, publish to Instagram and LinkedIn, and record the result.",
+    "cover": {
+      "src": "/images/case-studies/ai-content-engine.webp",
+      "alt": "Simple flow diagram of the AI content engine",
+      "caption": "",
+      "width": 1200,
+      "height": 675
+    },
+    "stats": [
+      {
+        "value": "20",
+        "label": "Steps in the workflow"
+      },
+      {
+        "value": "2",
+        "label": "Channels published"
+      },
+      {
+        "value": "1",
+        "label": "Calendar to manage"
+      }
+    ],
+    "statsNote": "Counts come from the workflow shown on this page.",
+    "problem": [
+      "Many teams plan content in a spreadsheet and rely on one busy person to do the rest. That person checks the date, writes the post, finds an image, adapts it for each channel and remembers to log it.",
+      "None of these tasks is hard. Together, every day, they are easy to drop. When the week gets busy, posts are missed and nobody is sure what went out.",
+      "Scheduling tools help with timing, but someone still has to write and design every post first."
+    ],
+    "built": [
+      {
+        "title": "The calendar is the control panel",
+        "text": "The team fills in a Google Sheet. Each day the engine looks for that day's entry and stops cleanly if there is none."
+      },
+      {
+        "title": "Copy written for each channel",
+        "text": "An AI agent writes the post from the plan, following the rules set for the channel."
+      },
+      {
+        "title": "Images to match",
+        "text": "An image is generated to go with the copy, so posts do not wait for design time."
+      },
+      {
+        "title": "Publishing",
+        "text": "A router sends the finished post to Instagram or LinkedIn through Buffer."
+      },
+      {
+        "title": "A record of every result",
+        "text": "Successful posts and errors are both written back to the sheet."
+      }
+    ],
+    "outcome": [
+      "The team decides what to say, and the engine handles the daily production. If a channel fails, the error is logged where the team already works, so it can be fixed instead of discovered weeks later."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/ai-content-engine-workflow.webp",
+        "alt": "Full workflow from daily trigger and calendar check through AI writing and image generation to Instagram and LinkedIn",
+        "caption": "The full workflow, from the daily trigger to publishing and logging.",
+        "width": 1963,
+        "height": 722
+      }
+    ],
+    "site": "",
+    "flow": [
+      {
+        "title": "1. Check the plan",
+        "steps": [
+          [
+            {
+              "icon": "Clock",
+              "label": "Daily trigger",
+              "detail": "Runs every day"
+            }
+          ],
+          [
+            {
+              "icon": "Table",
+              "label": "Read calendar",
+              "detail": "Google Sheets"
+            }
+          ],
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Post due today?",
+              "detail": "Matches the date"
+            }
+          ],
+          [
+            {
+              "icon": "Bot",
+              "label": "Yes: start writing",
+              "detail": "Go to stage 2"
+            },
+            {
+              "icon": "CircleStop",
+              "label": "No: stop",
+              "detail": "Nothing is posted"
+            }
+          ]
+        ]
+      },
+      {
+        "title": "2. Create the post",
+        "steps": [
+          [
+            {
+              "icon": "Bot",
+              "label": "Write the copy",
+              "detail": "AI agent on Groq"
+            }
+          ],
+          [
+            {
+              "icon": "Image",
+              "label": "Create the image",
+              "detail": "Runware"
+            }
+          ],
+          [
+            {
+              "icon": "FileText",
+              "label": "Prepare the post",
+              "detail": "Format for each channel"
+            }
+          ]
+        ]
+      },
+      {
+        "title": "3. Publish and record",
+        "steps": [
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Channel router",
+              "detail": "Picks the route"
+            }
+          ],
+          [
+            {
+              "icon": "Instagram",
+              "label": "Instagram",
+              "detail": "Posted by Buffer"
+            },
+            {
+              "icon": "Linkedin",
+              "label": "LinkedIn",
+              "detail": "Posted by Buffer"
+            }
+          ],
+          [
+            {
+              "icon": "ListChecks",
+              "label": "Log the result",
+              "detail": "Posted or failed"
+            }
+          ]
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Regular posting with a small team",
+        "text": "It suits companies that know what they want to say but struggle to publish consistently."
+      },
+      {
+        "title": "Several brands or channels",
+        "text": "Settings sit in one place, so the same engine can be adapted without rebuilding it."
+      },
+      {
+        "title": "Teams that want approval first",
+        "text": "A review step can be added before publishing, so a person signs off each post."
+      }
+    ]
+  },
+  {
+    "slug": "ai-voice-agents",
+    "name": "AI Voice Agents",
+    "kind": "AI automation",
+    "industry": "Bookings and customer calls",
+    "title": "AI voice agents that answer calls and book appointments",
+    "metaTitle": "AI Voice Agent Case Study: Calls to Bookings | AirBridge Devs",
+    "description": "How AirBridge Devs built AI voice agents that answer calls, book appointments, update HubSpot and send reminders, plus an agent that navigates phone menus.",
+    "summary": "This AI voice receptionist answers calls at any hour and turns them into confirmed appointments. AirBridge Devs built the full path: the conversation, the calendar booking, the customer record, the confirmation and the reminder.",
+    "cover": {
+      "src": "/images/case-studies/ai-voice-agents.webp",
+      "alt": "Simple flow diagram of the AI voice receptionist",
+      "caption": "",
+      "width": 1200,
+      "height": 675
+    },
+    "stats": [
+      {
+        "value": "24/7",
+        "label": "Call coverage"
+      },
+      {
+        "value": "22",
+        "label": "Steps in the workflow"
+      },
+      {
+        "value": "2",
+        "label": "Flows: live calls and reminders"
+      }
+    ],
+    "statsNote": "The step count comes from the workflow shown on this page.",
+    "problem": [
+      "Calls often arrive at the worst time: at lunch, after hours or when the front desk is already busy. Many go to voicemail, and some of those callers never try again.",
+      "Answering is only the start. Someone still has to add the appointment, update the customer record, send a confirmation and remember the reminder.",
+      "When any of those steps is missed, the business finds out when the customer does not arrive."
+    ],
+    "built": [
+      {
+        "title": "The conversation",
+        "text": "A voice agent built on Vapi speaks with the caller. Every call is summarised and logged, whether or not it ends in a booking."
+      },
+      {
+        "title": "The booking",
+        "text": "When the caller wants an appointment, the system creates the calendar event and sends an email confirmation."
+      },
+      {
+        "title": "The customer record",
+        "text": "The contact is created or updated in HubSpot, with a note about the call."
+      },
+      {
+        "title": "The reminder",
+        "text": "A scheduled flow checks upcoming bookings, sends the reminders that are due and marks them as sent, so nobody is reminded twice."
+      },
+      {
+        "title": "Rules by business type",
+        "text": "A routing step applies different booking rules for different kinds of business."
+      }
+    ],
+    "outcome": [
+      "One phone call can produce the calendar event, the customer record and the confirmation without anyone typing. Calls that do not end in a booking are still logged, so the team can follow them up."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/ai-voice-agents-workflow.webp",
+        "alt": "Two-lane workflow with live call handling above and scheduled reminders below",
+        "caption": "Live calls run in the top lane and reminders in the bottom lane.",
+        "width": 1911,
+        "height": 568
+      },
+      {
+        "src": "/images/case-studies/ai-voice-agents-booking.webp",
+        "alt": "Close-up of the booking path from booking intent to calendar, sheet, email and HubSpot",
+        "caption": "What happens when a caller books.",
+        "width": 2026,
+        "height": 476
+      }
+    ],
+    "site": "",
+    "flow": [
+      {
+        "title": "1. The live call",
+        "steps": [
+          [
+            {
+              "icon": "PhoneCall",
+              "label": "Call comes in",
+              "detail": "Vapi voice agent"
+            }
+          ],
+          [
+            {
+              "icon": "FileText",
+              "label": "Summarise and log",
+              "detail": "Every call, booked or not"
+            }
+          ],
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Wants to book?",
+              "detail": "Read from the call"
+            }
+          ],
+          [
+            {
+              "icon": "CalendarCheck",
+              "label": "Yes: book it",
+              "detail": "Go to stage 2"
+            },
+            {
+              "icon": "CircleStop",
+              "label": "No booking",
+              "detail": "Call stays logged"
+            }
+          ]
+        ]
+      },
+      {
+        "title": "2. The booking",
+        "steps": [
+          [
+            {
+              "icon": "Calendar",
+              "label": "Create the event",
+              "detail": "Google Calendar"
+            }
+          ],
+          [
+            {
+              "icon": "Table",
+              "label": "Save the booking",
+              "detail": "Google Sheets"
+            }
+          ],
+          [
+            {
+              "icon": "Mail",
+              "label": "Confirm",
+              "detail": "Gmail"
+            }
+          ],
+          [
+            {
+              "icon": "Contact",
+              "label": "Update the CRM",
+              "detail": "HubSpot contact and note"
+            }
+          ]
+        ]
+      },
+      {
+        "title": "3. The reminder",
+        "steps": [
+          [
+            {
+              "icon": "Clock",
+              "label": "Scheduled check",
+              "detail": "Runs on a timer"
+            }
+          ],
+          [
+            {
+              "icon": "ClipboardList",
+              "label": "Read bookings",
+              "detail": "Google Sheets"
+            }
+          ],
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Reminder due?",
+              "detail": "Checked one by one"
+            }
+          ],
+          [
+            {
+              "icon": "Send",
+              "label": "Send and mark sent",
+              "detail": "Gmail, then the sheet"
+            },
+            {
+              "icon": "CircleStop",
+              "label": "Not due",
+              "detail": "Moves to the next one"
+            }
+          ]
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Appointment-based businesses",
+        "text": "Clinics, salons, trades and professional services lose work when a call goes unanswered."
+      },
+      {
+        "title": "Teams with calls after hours",
+        "text": "The agent covers evenings, weekends and busy periods without extra shifts."
+      },
+      {
+        "title": "Businesses that already use a CRM",
+        "text": "Bookings and notes go into the tools the team has, so there is no new system to check."
+      }
+    ]
+  },
+  {
+    "slug": "multi-agent-rag",
+    "name": "Multi-Agent RAG",
+    "kind": "AI automation",
+    "industry": "Customer service",
+    "title": "Multi-agent RAG: six AI agents behind one endpoint",
+    "metaTitle": "Multi-Agent RAG Case Study: Six AI Agents | AirBridge Devs",
+    "description": "How AirBridge Devs built a multi-agent RAG system that routes each conversation to a booking, inquiry, complaint or emergency agent using real knowledge.",
+    "summary": "This customer service system uses six AI agents behind one entry point. AirBridge Devs built it so that one agent works out what the customer needs, retrieval finds the right information, and a specialist agent handles the request.",
+    "cover": {
+      "src": "/images/case-studies/multi-agent-rag.webp",
+      "alt": "Simple flow diagram of the multi-agent RAG system",
+      "caption": "",
+      "width": 1200,
+      "height": 675
+    },
+    "stats": [
+      {
+        "value": "6",
+        "label": "AI agents"
+      },
+      {
+        "value": "4",
+        "label": "Conversation routes"
+      },
+      {
+        "value": "1",
+        "label": "Entry point"
+      }
+    ],
+    "statsNote": "Counts come from the workflow shown on this page.",
+    "problem": [
+      "A single AI agent is often asked to do everything: take bookings, answer questions, calm an unhappy customer and recognise an emergency. It rarely does all four well.",
+      "When an agent lacks the right information, it may give an answer that sounds correct and is not.",
+      "It is also hard to improve. A change to one large prompt that fixes complaints can quietly break bookings."
+    ],
+    "built": [
+      {
+        "title": "Agent 1: Classifier",
+        "text": "Reads each message and decides what the customer wants. It can use more than one model, so routing does not depend on a single one."
+      },
+      {
+        "title": "Retrieval",
+        "text": "Retrieval-augmented generation (RAG) looks up relevant information before a specialist replies."
+      },
+      {
+        "title": "Agent 2: Booking",
+        "text": "Handles appointments, creates the calendar event and logs the confirmed booking."
+      },
+      {
+        "title": "Agent 3: Inquiry",
+        "text": "Answers questions from the knowledge base."
+      },
+      {
+        "title": "Agents 4 and 5: Complaint and Emergency",
+        "text": "Complaints and urgent messages each have their own route, separate from everyday questions."
+      },
+      {
+        "title": "Agent 6: Analytics",
+        "text": "Reviews the conversation log to show where routing and replies can improve."
+      }
+    ],
+    "outcome": [
+      "Each agent has one clear job, so it can be tested and improved separately. Every conversation is logged, which gives the team evidence for what to change next."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/multi-agent-rag-workflow.webp",
+        "alt": "Workflow from entry point through classifier and retrieval to four specialist agents, then logging and analytics",
+        "caption": "One entry point, four specialist routes and a shared log.",
+        "width": 1280,
+        "height": 504
+      }
+    ],
+    "site": "",
+    "flow": [
+      {
+        "title": "1. Understand the message",
+        "steps": [
+          [
+            {
+              "icon": "MessageSquare",
+              "label": "Message arrives",
+              "detail": "One entry point"
+            }
+          ],
+          [
+            {
+              "icon": "Target",
+              "label": "Agent 1: Classifier",
+              "detail": "Finds the intent"
+            }
+          ],
+          [
+            {
+              "icon": "Search",
+              "label": "Retrieval",
+              "detail": "Finds relevant knowledge"
+            }
+          ],
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Router",
+              "detail": "Picks a specialist"
+            }
+          ]
+        ]
+      },
+      {
+        "title": "2. The right agent responds",
+        "steps": [
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Routed message",
+              "detail": "With its knowledge"
+            }
+          ],
+          [
+            {
+              "icon": "CalendarCheck",
+              "label": "Agent 2: Booking",
+              "detail": "Creates calendar events"
+            },
+            {
+              "icon": "BookOpen",
+              "label": "Agent 3: Inquiry",
+              "detail": "Answers from knowledge"
+            },
+            {
+              "icon": "AlertTriangle",
+              "label": "Agent 4: Complaint",
+              "detail": "Resolves or escalates"
+            },
+            {
+              "icon": "Siren",
+              "label": "Agent 5: Emergency",
+              "detail": "Has its own route"
+            }
+          ],
+          [
+            {
+              "icon": "Table",
+              "label": "Log",
+              "detail": "Every conversation"
+            }
+          ],
+          [
+            {
+              "icon": "BarChart3",
+              "label": "Agent 6: Analytics",
+              "detail": "Shows what to improve"
+            }
+          ]
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Mixed enquiries",
+        "text": "It suits businesses that receive bookings, questions and complaints through the same channel."
+      },
+      {
+        "title": "Answers that must be accurate",
+        "text": "Replies draw on the company's own information instead of the model's general knowledge."
+      },
+      {
+        "title": "Services that will grow",
+        "text": "A new type of request can be added as a new route, without rewriting the others."
+      }
+    ]
+  },
+  {
+    "slug": "b2b-saas-lead-qualification",
+    "name": "B2B SaaS Lead Qualification",
+    "kind": "AI automation",
+    "industry": "B2B SaaS sales",
+    "title": "B2B SaaS lead qualification: every lead scored and routed",
+    "metaTitle": "B2B SaaS Lead Qualification Case Study | AirBridge Devs",
+    "description": "How AirBridge Devs built a B2B SaaS lead qualification engine that enriches leads with Apollo, scores them, updates HubSpot and alerts sales in Slack.",
+    "summary": "This lead qualification engine helps B2B SaaS sales teams spend their time on the right companies. AirBridge Devs built it to research each new lead, score the fit, update HubSpot and start the right follow-up automatically.",
+    "cover": {
+      "src": "/images/case-studies/lead-qualification-engine.webp",
+      "alt": "Simple flow diagram of the lead qualification engine",
+      "caption": "",
+      "width": 1200,
+      "height": 675
+    },
+    "stats": [
+      {
+        "value": "3",
+        "label": "Lead tiers"
+      },
+      {
+        "value": "5",
+        "label": "Steps from new lead to saved score"
+      },
+      {
+        "value": "0",
+        "label": "Manual sorting steps"
+      }
+    ],
+    "statsNote": "Counts come from the workflow shown on this page.",
+    "problem": [
+      "Leads often arrive faster than a sales team can check them. For each one, a rep opens the CRM, looks up the company and guesses whether it is a good fit.",
+      "The guess changes from one rep to the next. Strong leads wait in the queue while time goes to companies that were never likely to buy.",
+      "Leads that are not ready yet are easily forgotten, even though some of them will be ready later."
+    ],
+    "built": [
+      {
+        "title": "Enrichment",
+        "text": "A new lead triggers a HubSpot lookup. Apollo.io then adds company details that the form did not ask for."
+      },
+      {
+        "title": "Scoring you can read",
+        "text": "The rules sit in one visible step. The sales team can see how a score was reached and change what counts."
+      },
+      {
+        "title": "High fit",
+        "text": "The team gets a Slack alert and a HubSpot task. A follow-up email goes out a day later."
+      },
+      {
+        "title": "Medium fit",
+        "text": "The lead enters a two-step email sequence, so contact continues without a rep chasing it."
+      },
+      {
+        "title": "Everything else",
+        "text": "The contact moves to a nurture status in HubSpot, which keeps the pipeline clean without losing the lead."
+      }
+    ],
+    "outcome": [
+      "Reps can start with the leads that fit, with the research already attached. Every other lead still gets a suitable next step, and the same rules apply to all of them."
+    ],
+    "images": [
+      {
+        "src": "/images/case-studies/lead-qualification-engine-workflow.webp",
+        "alt": "Workflow from new lead through HubSpot, Apollo and scoring into three follow-up routes",
+        "caption": "One score decides which of three follow-up routes a lead takes.",
+        "width": 1805,
+        "height": 787
+      }
+    ],
+    "site": "",
+    "flow": [
+      {
+        "title": "1. Enrich and score",
+        "steps": [
+          [
+            {
+              "icon": "UserPlus",
+              "label": "New lead",
+              "detail": "From the web form"
+            }
+          ],
+          [
+            {
+              "icon": "Contact",
+              "label": "Check the CRM",
+              "detail": "HubSpot lookup"
+            }
+          ],
+          [
+            {
+              "icon": "Search",
+              "label": "Enrich",
+              "detail": "Apollo.io company data"
+            }
+          ],
+          [
+            {
+              "icon": "Target",
+              "label": "Score the fit",
+              "detail": "Visible, editable rules"
+            }
+          ]
+        ]
+      },
+      {
+        "title": "2. Start the right follow-up",
+        "steps": [
+          [
+            {
+              "icon": "GitBranch",
+              "label": "Tier",
+              "detail": "Saved to HubSpot"
+            }
+          ],
+          [
+            {
+              "icon": "Slack",
+              "label": "High fit",
+              "detail": "Slack alert and sales task"
+            },
+            {
+              "icon": "Clock",
+              "label": "Medium fit",
+              "detail": "Wait 3 days"
+            },
+            {
+              "icon": "Sprout",
+              "label": "Everything else",
+              "detail": "Nurture status in HubSpot"
+            }
+          ],
+          [
+            {
+              "icon": "Mail",
+              "label": "High fit: email",
+              "detail": "One day later"
+            },
+            {
+              "icon": "Mail",
+              "label": "Medium fit: two emails",
+              "detail": "The second 4 days later"
+            },
+            {
+              "icon": "Contact",
+              "label": "Others: stay in the CRM",
+              "detail": "Ready if the fit changes"
+            }
+          ]
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Steady inbound demand",
+        "text": "It suits teams that receive more leads than they can research by hand."
+      },
+      {
+        "title": "A clear idea of a good customer",
+        "text": "The scoring works best when the team can describe who buys and why."
+      },
+      {
+        "title": "Teams already on HubSpot",
+        "text": "Scores, tasks and statuses are saved in the CRM that reps already use."
+      }
+    ]
+  }
+]

@@ -49,6 +49,11 @@ export const PAGE_META: Record<string, { title: string; description: string }> =
     description:
       "Practical articles on AI agents, LLM cost optimisation, AI for real estate, e-commerce and restaurants, and hiring GenAI engineers.",
   },
+  "/case-studies": {
+    title: "Case Studies: AI Agents and Products Built | AirBridge Devs",
+    description:
+      "See what AirBridge Devs has built: a B2B marketplace, QR payments, property monitoring, AI voice agents, multi-agent RAG and lead qualification.",
+  },
   "/terms": {
     title: "Terms and Conditions | AirBridge Devs",
     description: "Terms and conditions for airbridgedevs.com, its subdomains and airbridgedevs.co.",

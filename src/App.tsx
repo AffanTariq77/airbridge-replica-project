@@ -12,6 +12,8 @@ const ContactUs = lazy(() => import("./pages/ContactUs"));
 const BookADemo = lazy(() => import("./pages/BookADemo"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
+const CaseStudies = lazy(() => import("./pages/CaseStudies"));
+const CaseStudy = lazy(() => import("./pages/CaseStudy"));
 const Terms = lazy(() => import("./pages/Terms"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
@@ -31,7 +33,7 @@ function ScrollToTop() {
   React.useEffect(() => {
     prerendered = ""; // later navigations get the plain fallback
     window.scrollTo({ top: 0, left: 0, behavior: "auto" });
-    // Blog posts and the 404 page set their own tags
+    // Blog posts, case studies and the 404 page set their own tags
     const meta = PAGE_META[pathname];
     if (meta) setMeta(pathname, meta.title, meta.description);
   }, [pathname]);
@@ -53,6 +55,8 @@ const App = () => (
         <Route path="/bookademo" element={<BookADemo />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
+        <Route path="/case-studies" element={<CaseStudies />} />
+        <Route path="/case-studies/:slug" element={<CaseStudy />} />
         <Route path="/terms" element={<Terms />} />
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="*" element={<NotFound />} />
