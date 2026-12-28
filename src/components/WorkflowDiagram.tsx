@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import {
   AlertTriangle, BarChart3, BookOpen, Bot, Calendar, CalendarCheck, CircleStop, ClipboardList, Clock, Contact,
   FileText, GitBranch, Image, Instagram, Linkedin, ListChecks, Mail, MessageSquare, PhoneCall, Search, Send,
-  Siren, Slack, Sprout, Table, Target, UserPlus, type LucideIcon,
+  Siren, Slack, Sprout, Table, Target, UserPlus, Workflow, type LucideIcon,
 } from "lucide-react";
 import type { CaseStudy } from "@/lib/caseStudies";
 
@@ -54,7 +54,7 @@ const WorkflowDiagram = ({ lanes }: { lanes: CaseStudy["flow"] }) => (
               {index > 0 && <Wires from={lane.steps[index - 1].length} to={nodes.length} />}
               <ul className="flex min-w-0 flex-1 flex-col gap-3 lg:gap-0">
                 {nodes.map((node) => {
-                  const Icon = ICONS[node.icon];
+                  const Icon = ICONS[node.icon] ?? Workflow;
                   return (
                     <li key={node.label} className="flex flex-1 items-center lg:py-1.5">
                       <div className="flex w-full items-center gap-3 rounded-xl border border-primary/25 bg-white p-3.5 shadow-sm">
