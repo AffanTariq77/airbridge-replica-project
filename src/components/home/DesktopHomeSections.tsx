@@ -102,8 +102,8 @@ const DesktopHomeSections = () => {
   const [contactOpen, setContactOpen] = useState(false);
   return (
     <>
-      <DeferredSection minHeight={2500}>
-        <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 2500px" }}>
+      <DeferredSection minHeight={2770}>
+        <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 2770px" }}>
        <section className="py-20 bg-[#FFFFFF]">
   <div className="container mx-auto px-6 text-center">
     
@@ -129,6 +129,10 @@ const DesktopHomeSections = () => {
 
   </div>
 </section>
+
+          <Suspense fallback={<div className="min-h-[272px]" aria-hidden="true" />}>
+            <ClientCarousel />
+          </Suspense>
 
           <section className="relative min-h-[650px] sm:min-h-[700px] md:min-h-[700px] lg:min-h-[800px]">
             <div className="absolute inset-0 bg-secondary">
@@ -213,7 +217,7 @@ const DesktopHomeSections = () => {
         </div>
       </DeferredSection>
 
-      <DeferredSection minHeight={1300}>
+      <DeferredSection minHeight={1080}>
         <>
           <Suspense fallback={<div className="min-h-[400px]" aria-hidden="true" />}>
             <StrategicFocus
@@ -271,13 +275,6 @@ const DesktopHomeSections = () => {
               </div>
             </div>
           </section>
-
-          <div className="bg-[#FFFFFF]" style={{ contentVisibility: "auto", containIntrinsicSize: "1px 220px" }}>
-            <hr className="w-[80%] mx-auto" />
-            <Suspense fallback={<div className="min-h-[220px]" aria-hidden="true" />}>
-              <ClientCarousel />
-            </Suspense>
-          </div>
 
           <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 760px" }}>
             <Suspense fallback={<div className="min-h-[400px]" aria-hidden="true" />}>
