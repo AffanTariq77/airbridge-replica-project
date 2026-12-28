@@ -2,7 +2,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import ServiceCard from "@/components/ServiceCard";
+import { Link } from "react-router-dom";
 import CTASection from "@/components/CTASection";
+import CaseStudyCard from "@/components/CaseStudyCard";
+import { CASE_STUDIES } from "@/lib/caseStudies";
 import { Compass, Layers, Rocket, Shield } from "lucide-react";
 
 const Services = () => {
@@ -139,6 +142,22 @@ const Services = () => {
       </section>
 
       {/* CTA Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-6">
+          <div className="mb-10 flex flex-wrap items-baseline justify-between gap-4">
+            <h2 className="text-3xl font-bold lg:text-4xl">Work we have delivered</h2>
+            <Link to="/case-studies" className="font-semibold text-primary hover:underline">
+              See all case studies
+            </Link>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {["uselocal-qr-payments", "ai-voice-agents", "raff-b2b-retail-marketplace"].map((slug) => (
+              <CaseStudyCard key={slug} study={CASE_STUDIES.find((study) => study.slug === slug)!} />
+            ))}
+          </div>
+        </div>
+      </section>
+
       <CTASection
         badge="Request Free Trial"
         title="Initiate Contact"

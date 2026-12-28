@@ -95,6 +95,9 @@ const Footer = () => {
               <Link to="/services" className={linkClass}>
                 Strategic AI Consulting
               </Link>
+              <Link to="/case-studies" className={linkClass}>
+                Case Studies
+              </Link>
               <Link to="/blog" className={linkClass}>
                 Blog
               </Link>

@@ -10,6 +10,7 @@ const Header = () => {
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
     { name: "AI Expertise", path: "/ai-expertise" },
+    { name: "Case Studies", path: "/case-studies" },
     { name: "Blogs", path: "/blog" },
     { name: "About Us", path: "/about-us" },
     { name: "Contact Us", path: "/contact-us" },
@@ -42,12 +43,12 @@ const Header = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-10">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-10">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`nav-link text-sm ${isActive(link.path) ? "text-primary" : ""
+                className={`nav-link whitespace-nowrap text-sm ${isActive(link.path) ? "text-primary" : ""
                   }`}
               >
                 {link.name}

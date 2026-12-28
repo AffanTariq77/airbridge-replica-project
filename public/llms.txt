@@ -14,6 +14,19 @@
 - [AI expertise](https://airbridgedevs.com/ai-expertise): LLM integrations, AI guardrails, automation, secure AI systems
 - [LLM cost optimisation](https://airbridgedevs.co): LLM cost audits that cut model API spend
 
+## Case studies
+
+- [All case studies](https://airbridgedevs.com/case-studies)
+- [Raff](https://airbridgedevs.com/case-studies/raff-b2b-retail-marketplace): B2B retail marketplace, Saudi Arabia
+- [VacantWatch and Boarded to Built](https://airbridgedevs.com/case-studies/vacantwatch-boarded-to-built): vacant property monitoring, United States
+- [The Guest House Natchez](https://airbridgedevs.com/case-studies/guest-house-natchez): hotel website and supporter campaign, United States
+- [Workability](https://airbridgedevs.com/case-studies/workability-ergofit-examfit): occupational health software
+- [UseLocal](https://airbridgedevs.com/case-studies/uselocal-qr-payments): QR pay-at-table platform, Gulf
+- [AI content engine](https://airbridgedevs.com/case-studies/ai-content-engine): automated social publishing
+- [AI voice agents](https://airbridgedevs.com/case-studies/ai-voice-agents): call answering and booking
+- [Multi-agent RAG](https://airbridgedevs.com/case-studies/multi-agent-rag): six specialist agents behind one endpoint
+- [B2B SaaS lead qualification](https://airbridgedevs.com/case-studies/b2b-saas-lead-qualification): lead scoring and routing
+
 ## Company
 
 - [About us](https://airbridgedevs.com/about-us)
