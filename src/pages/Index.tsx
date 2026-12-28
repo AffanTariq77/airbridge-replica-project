@@ -82,15 +82,16 @@ const Index = () => {
             {/* Hero text — no animation so LCP text paints immediately */}
             <div className="mt-0 mb-8 lg:mb-0">
               <span className="section-badge mb-6 inline-block text-[14px] font-bold text-[#222222] bg-[#FFFFFF] rounded-full shadow-sm">
-                YOUR AI ENGINEERING TEAM
+                AI AND SOFTWARE ENGINEERING
               </span>
               <h1 className="[text-wrap:balance] text-4xl lg:text-[40px] font-extrabold mb-6 leading-[1.2] text-[#000000] font-inter">
-                AI Agents That Take Real Work Off Your Team
+                AI, Custom Software and the Engineers to Build Them
               </h1>
               <p className="text-lg text-[#444444] mb-8 max-w-xl leading-relaxed">
-                We build AI agents, add AI to the software you already use, and cut
-                what you spend on LLMs. Need more hands? Our senior GenAI and
-                full-stack engineers can join your team.
+                From websites, marketplaces and payment systems to AI agents and
+                automation, we build new products and add AI to the ones you have.
+                We also cut LLM costs, and our senior GenAI and full-stack engineers
+                can join your team.
               </p>
               <div className="flex flex-wrap items-center gap-x-8 gap-y-5">
                 <Button
