@@ -67,7 +67,7 @@ await page.setViewport({ width: 1440, height: 900 });
 // Blog images are skipped too: only their URLs reach the HTML, and slow downloads time the build out
 await page.setRequestInterception(true);
 page.on("request", (r) =>
-  /storage\/v1\/object|googletagmanager|google-analytics|facebook|calendly/.test(r.url()) ? r.abort() : r.continue(),
+  /storage\/v1\/|googletagmanager|google-analytics|facebook|calendly/.test(r.url()) ? r.abort() : r.continue(),
 );
 
 const escape = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
