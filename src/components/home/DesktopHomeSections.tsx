@@ -1,6 +1,7 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import ServiceCard from "@/components/ServiceCard";
 import ContactFormModal from "@/components/ContactFormModal";
+import Testimonials from "@/components/Testimonials";
 
 const CTASection = lazy(() => import("@/components/CTASection"));
 const ClientCarousel = lazy(() => import("@/components/ui/ClientCarousel"));
@@ -102,8 +103,8 @@ const DesktopHomeSections = () => {
   const [contactOpen, setContactOpen] = useState(false);
   return (
     <>
-      <DeferredSection minHeight={2770}>
-        <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 2770px" }}>
+      <DeferredSection minHeight={3420}>
+        <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 3420px" }}>
        <section className="py-20 bg-[#FFFFFF]">
   <div className="container mx-auto px-6 text-center">
     
@@ -133,6 +134,7 @@ const DesktopHomeSections = () => {
           <Suspense fallback={<div className="min-h-[272px]" aria-hidden="true" />}>
             <ClientCarousel />
           </Suspense>
+          <Testimonials />
 
           <section className="relative min-h-[650px] sm:min-h-[700px] md:min-h-[700px] lg:min-h-[800px]">
             <div className="absolute inset-0 bg-secondary">
