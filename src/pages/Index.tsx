@@ -7,6 +7,7 @@ import ContactFormModal from "@/components/ContactFormModal";
 
 const Footer = lazy(() => import("@/components/Footer"));
 const ClientCarousel = lazy(() => import("@/components/ui/ClientCarousel"));
+const Testimonials = lazy(() => import("@/components/Testimonials"));
 const DesktopHomeSections = lazy(() => import("@/components/home/DesktopHomeSections"));
 
 // Synchronous mobile detection - prevents layout shift
@@ -146,6 +147,9 @@ const Index = () => {
 
           <Suspense fallback={<div className="min-h-[152px]" aria-hidden="true" />}>
             <ClientCarousel />
+          </Suspense>
+          <Suspense fallback={<div className="min-h-[650px]" aria-hidden="true" />}>
+            <Testimonials />
           </Suspense>
 
           <section className="py-12 bg-[#F7F4FD]">

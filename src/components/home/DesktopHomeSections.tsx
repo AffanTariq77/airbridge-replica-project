@@ -4,6 +4,7 @@ import ContactFormModal from "@/components/ContactFormModal";
 
 const CTASection = lazy(() => import("@/components/CTASection"));
 const ClientCarousel = lazy(() => import("@/components/ui/ClientCarousel"));
+const Testimonials = lazy(() => import("@/components/Testimonials"));
 const StrategicFocus = lazy(() => import("@/components/StrategicFocus"));
 const Footer = lazy(() => import("@/components/Footer"));
 
@@ -102,8 +103,8 @@ const DesktopHomeSections = () => {
   const [contactOpen, setContactOpen] = useState(false);
   return (
     <>
-      <DeferredSection minHeight={2770}>
-        <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 2770px" }}>
+      <DeferredSection minHeight={3420}>
+        <div style={{ contentVisibility: "auto", containIntrinsicSize: "1px 3420px" }}>
        <section className="py-20 bg-[#FFFFFF]">
   <div className="container mx-auto px-6 text-center">
     
@@ -132,6 +133,9 @@ const DesktopHomeSections = () => {
 
           <Suspense fallback={<div className="min-h-[272px]" aria-hidden="true" />}>
             <ClientCarousel />
+          </Suspense>
+          <Suspense fallback={<div className="min-h-[650px]" aria-hidden="true" />}>
+            <Testimonials />
           </Suspense>
 
           <section className="relative min-h-[650px] sm:min-h-[700px] md:min-h-[700px] lg:min-h-[800px]">
