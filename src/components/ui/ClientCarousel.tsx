@@ -2,12 +2,16 @@
 const clientLogos = [
   { name: "UseLocal", logo: "/images/clients/uselocal.webp", width: 325 },
   { name: "Raff", logo: "/images/clients/raff.webp", width: 135 },
+  { name: "FuseSport", logo: "/images/clients/fusesport.webp", width: 635 },
   { name: "WorkerFIT", logo: "/images/clients/workerfit.webp", width: 466 },
   { name: "Boarded to Built", logo: "/images/clients/boarded-to-built.webp", width: 332 },
+  { name: "SPAi", logo: "/images/clients/spai.webp", width: 372 },
   { name: "Devblock", logo: "/images/clients/devblock.webp", width: 492 },
   { name: "The Guest House Natchez", logo: "/images/clients/guest-house-natchez.webp", width: 166 },
+  { name: "WOW AI", logo: "/images/clients/wow-ai.webp", width: 504 },
   { name: "VacantWatch", logo: "/images/clients/vacantwatch.webp", width: 479 },
   { name: "إثنين", logo: "/images/clients/ithnain.webp", width: 336 },
+  { name: "Red or Nude", logo: "/images/clients/red-or-nude.webp", width: 351 },
   { name: "FanFood", logo: "/images/clients/fanfood.webp", width: 498 },
 ];
 

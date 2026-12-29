@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 import ContactFormModal from "@/components/ContactFormModal";
 
 const Footer = lazy(() => import("@/components/Footer"));
+const ClientCarousel = lazy(() => import("@/components/ui/ClientCarousel"));
 const DesktopHomeSections = lazy(() => import("@/components/home/DesktopHomeSections"));
 
 // Synchronous mobile detection - prevents layout shift
@@ -81,23 +82,28 @@ const Index = () => {
             {/* Hero text — no animation so LCP text paints immediately */}
             <div className="mt-0 mb-8 lg:mb-0">
               <span className="section-badge mb-6 inline-block text-[14px] font-bold text-[#222222] bg-[#FFFFFF] rounded-full shadow-sm">
-                INTO THE FUTURE
+                AI AND SOFTWARE ENGINEERING
               </span>
-              <h1 className="text-4xl lg:text-[40px] font-extrabold mb-6 leading-[1.2] text-[#000000] font-inter">
-                AI Agents, LLM Cost Audits and GenAI Engineers
+              <h1 className="[text-wrap:balance] text-4xl lg:text-[40px] font-extrabold mb-6 leading-[1.2] text-[#000000] font-inter">
+                AI, Custom Software and the Engineers to Build Them
               </h1>
               <p className="text-lg text-[#444444] mb-8 max-w-xl leading-relaxed">
-                Your strategic airbridge to the forefront of technology. We provide
-                complete, mission-driven teams that specialize in advanced AI
-                and full-stack development. They will help you integrate LLMs, fortify
-                your systems, and make your business operations more effective.
+                From websites, marketplaces and payment systems to AI agents and
+                automation, we build new products and add AI to the ones you have.
+                We also cut LLM costs, and our senior GenAI and full-stack engineers
+                can join your team.
               </p>
-              <Button
-                onClick={() => setContactOpen(true)}
-                className="btn-gradient px-8 py-6 text-base font-bold rounded-full hover:scale-105 transition-transform uppercase tracking-wider"
-              >
-                Deploy a Mission Team
-              </Button>
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-5">
+                <Button
+                  onClick={() => setContactOpen(true)}
+                  className="btn-gradient px-8 py-6 text-base font-bold rounded-full hover:scale-105 transition-transform uppercase tracking-wider"
+                >
+                  Book a Briefing
+                </Button>
+                <Link to="/case-studies" className="font-bold text-[#222222] underline underline-offset-4 hover:text-primary">
+                  See our case studies
+                </Link>
+              </div>
             </div>
 
             {/* Hero image — eager on desktop for fast LCP */}
@@ -137,6 +143,10 @@ const Index = () => {
               </div>
             </div>
           </section>
+
+          <Suspense fallback={<div className="min-h-[152px]" aria-hidden="true" />}>
+            <ClientCarousel />
+          </Suspense>
 
           <section className="py-12 bg-[#F7F4FD]">
             <div className="container mx-auto px-4 text-center">
