@@ -1,10 +1,10 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import ServiceCard from "@/components/ServiceCard";
 import ContactFormModal from "@/components/ContactFormModal";
+import Testimonials from "@/components/Testimonials";
 
 const CTASection = lazy(() => import("@/components/CTASection"));
 const ClientCarousel = lazy(() => import("@/components/ui/ClientCarousel"));
-const Testimonials = lazy(() => import("@/components/Testimonials"));
 const StrategicFocus = lazy(() => import("@/components/StrategicFocus"));
 const Footer = lazy(() => import("@/components/Footer"));
 
@@ -134,9 +134,7 @@ const DesktopHomeSections = () => {
           <Suspense fallback={<div className="min-h-[272px]" aria-hidden="true" />}>
             <ClientCarousel />
           </Suspense>
-          <Suspense fallback={<div className="min-h-[650px]" aria-hidden="true" />}>
-            <Testimonials />
-          </Suspense>
+          <Testimonials />
 
           <section className="relative min-h-[650px] sm:min-h-[700px] md:min-h-[700px] lg:min-h-[800px]">
             <div className="absolute inset-0 bg-secondary">

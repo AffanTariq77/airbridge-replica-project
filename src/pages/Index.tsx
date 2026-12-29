@@ -4,10 +4,10 @@ import ServiceCard from "@/components/ServiceCard";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import ContactFormModal from "@/components/ContactFormModal";
+import Testimonials from "@/components/Testimonials";
 
 const Footer = lazy(() => import("@/components/Footer"));
 const ClientCarousel = lazy(() => import("@/components/ui/ClientCarousel"));
-const Testimonials = lazy(() => import("@/components/Testimonials"));
 const DesktopHomeSections = lazy(() => import("@/components/home/DesktopHomeSections"));
 
 // Synchronous mobile detection - prevents layout shift
@@ -148,9 +148,7 @@ const Index = () => {
           <Suspense fallback={<div className="min-h-[152px]" aria-hidden="true" />}>
             <ClientCarousel />
           </Suspense>
-          <Suspense fallback={<div className="min-h-[650px]" aria-hidden="true" />}>
-            <Testimonials />
-          </Suspense>
+          <Testimonials />
 
           <section className="py-12 bg-[#F7F4FD]">
             <div className="container mx-auto px-4 text-center">
@@ -170,7 +168,7 @@ const Index = () => {
           </Suspense>
         </>
       ) : (
-        <Suspense fallback={<div className="min-h-[2600px] bg-white" aria-hidden="true" />}>
+        <Suspense fallback={<div className="min-h-[4500px] bg-white" aria-hidden="true" />}>
           <DesktopHomeSections />
         </Suspense>
       )}
